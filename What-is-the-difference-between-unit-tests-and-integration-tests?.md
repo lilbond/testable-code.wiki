@@ -1,4 +1,3 @@
-# What is the difference between unit tests and integration tests?
 As the name suggests, unit tests focus on a particular unit (class/function) and integration tests focus on overall system/feature.
 
 e.g. Let us consider an MVC REST service and try to understand Integration tests via it:
