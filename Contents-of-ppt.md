@@ -1,6 +1,6 @@
-* Testing (discussion on its importance)
-* Testing types
-* Unit Testing v/s Integration testing
-* Unit testing deep dive and benefits
-* Unit tests are hard! (identifying the real reason which makes unit tests hard to write)
-* Bad practices that make unit testing hard
+* [Testing (discussion on its importance)](https://github.com/lilbond/testable-code/wiki/1.-Testing---why%3F)
+* [Testing types](https://github.com/lilbond/testable-code/wiki/2.-Testing-Types)
+* [Unit Testing v/s Integration testing](https://github.com/lilbond/testable-code/wiki/What-is-the-difference-between-unit-tests-and-integration-tests%3F)
+* [Unit testing deep dive and benefits](https://github.com/lilbond/testable-code/wiki/4.-Unit-testing-deep-dive-and-benefits)
+* [Unit tests are hard!](https://github.com/lilbond/testable-code/wiki/5.-Unit-tests-are-hard!)
+* [Bad practices that make unit testing hard](https://github.com/lilbond/testable-code/wiki/6.-Bad-practices-that-make-unit-testing-hard)
